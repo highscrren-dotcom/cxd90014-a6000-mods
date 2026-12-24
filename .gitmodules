@@ -1,0 +1,9 @@
+[submodule "vendor/fwtool.py"]
+	path = vendor/fwtool.py
+	url = https://github.com/ma1co/fwtool.py.git
+[submodule "vendor/sony-pmca-re"]
+	path = vendor/sony-pmca-re
+	url = https://github.com/ma1co/Sony-PMCA-RE.git
+[submodule "vendor/OpenMemories-Framework"]
+	path = vendor/OpenMemories-Framework
+	url = https://github.com/ma1co/OpenMemories-Framework.git
